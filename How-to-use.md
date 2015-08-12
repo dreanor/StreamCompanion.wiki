@@ -25,15 +25,13 @@ Again, with a rightclick you can open up the **Add/Edit** menu. Here you can cre
 ![tabs.jpg](https://bitbucket.org/repo/e7oxe7/images/124329171-tabs.jpg)
 
 **Example:**
-1. Pick your favorite streaming website. **http://www.watchcartoononline.com**
-2. Find out the Whitespace replacement used by said website. **-**
-3. Build the generic url **{0}-season-{1}-episode-{2}** 
 
-* {0} is for where the title goes **this is required**
-* {1} is for the season goes
-* {2} is for where the episode number goes
-
-
+* Pick your favorite streaming website. **http://www.watchcartoononline.com**
+* Find out the Whitespace replacement used by said website. **-**
+* Build the generic url **{0}-season-{1}-episode-{2}** 
+  * {0} is for where the title goes **this is required**
+  * {1} is for the season goes
+  * {2} is for where the episode number goes
 
 ## Help ##
 Lastly this is where you can contact the developer, go to the official download page and go back to this tutorial.
