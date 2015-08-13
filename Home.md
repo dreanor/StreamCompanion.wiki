@@ -1,3 +1,5 @@
+Master Status: [![Build Status](https://travis-ci.org/dreanor/StreamCompanion.svg?branch=master)](https://travis-ci.org/dreanor/StreamCompanion)
+
 **Official Page:**
 [Dropbox](https://dl.dropboxusercontent.com/u/24979157/development/streamcompanion/index.html)
 
