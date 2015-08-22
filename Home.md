@@ -1,2 +1,1 @@
-Master Status: [![Build status](https://ci.appveyor.com/api/projects/status/q4gc9dgql402boy1?svg=true)](https://ci.appveyor.com/project/dreanor/streamcompanion)
-
+l
