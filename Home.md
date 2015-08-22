@@ -1,4 +1,4 @@
-Master Status: [![Build Status](https://travis-ci.org/dreanor/StreamCompanion.svg?branch=master)](https://travis-ci.org/dreanor/StreamCompanion) (broken in mono cause WPF)
+Master Status: [![Build status](https://ci.appveyor.com/api/projects/status/q4gc9dgql402boy1?svg=true)](https://ci.appveyor.com/project/dreanor/streamcompanion)
 
 **Official Page:**
 [Dropbox](https://dl.dropboxusercontent.com/u/24979157/development/streamcompanion/index.html)
