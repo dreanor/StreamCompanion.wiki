@@ -1,0 +1,24 @@
+```json
+{
+  "Streams": [
+    {
+      "Website": "http://www.watchcartoononline.com/{0}-season-{1}-episode-{2}",
+      "WhitespaceReplacement": "-",
+      "UsedOnTypes": "Mixed",
+      "StreamLanguage": "English"
+    },
+    {
+      "Website": "http://kinox.to/Stream/{0}-1.html,s{1}e{2}",
+      "WhitespaceReplacement": "_",
+      "UsedOnTypes": "Mixed",
+      "StreamLanguage": "English"
+    },
+    {
+      "Website": "http://watchseries.lt/episode/{0}_s{1}_e{2}.html",
+      "WhitespaceReplacement": "_",
+      "UsedOnTypes": "Mixed",
+      "StreamLanguage": "English"
+    }
+  ]
+}
+```
