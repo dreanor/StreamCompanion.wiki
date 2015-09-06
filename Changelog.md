@@ -10,11 +10,11 @@ Changed
 
 Improved
 - Handling for using premade streams.
-- Fail-safe loading for StreamTemplates in case the stored file gets deleted.
+- Fail-safe loading for Stream Templates in case the stored file gets deleted.
 
-Bug fixes
-- Fixed #7
-- Fixed #24
+Fixed
+- Opening the changelog would crashes the program
+- Templates could be deleted when creating new ones due to edit mode not changing correctly
 
 ___
 **1.6**
@@ -24,15 +24,19 @@ Removed
 
 ___
 **1.5**
-- Remodeled Status bar
-- Added Help menu
-- Added Tutorial on how to use
-- Grammar correction
-- Added deployment of Changelog
-- Updated Visuals
-- Updated width and height of UI
-- Fixed bug when no season would be selected
-- Fixed stream search when no season is selected
+Added
+- Status bar
+- Help menu
+- Tutorial on how to use
+
+Improved
+- Visuals
+- Width and Height of UI
+
+Fixed
+- Grammar
+- Bug when no season would be selected
+- Stream search when no season is selected
 
 ___
 **1.4**
