@@ -1,10 +1,29 @@
-1.0.6
-- Moved Project to GitHub
-- Integrated appveyor
-- Removed DropBox integration
-- Fixed #7
+**1.7 - Migration to Open Source**
 
-1.0.5
+Added
+- New premade StreamTemplates!
+- Check for new releases on GitHub.
+
+Changed
+- New Behavior when losing focus, the Title bar will now change to grey.
+- Required Version changed to .NET 4.5 for more interesting features.
+
+Improved
+- Handling for using premade streams.
+- Fail-safe loading for StreamTemplates in case the stored file gets deleted.
+
+Bug fixes
+- Fixed #7
+- Fixed #24
+
+___
+**1.6**
+
+Removed
+- DropBox integration
+
+___
+**1.5**
 - Remodeled Status bar
 - Added Help menu
 - Added Tutorial on how to use
@@ -15,43 +34,65 @@
 - Fixed bug when no season would be selected
 - Fixed stream search when no season is selected
 
-1.0.4
-- Improved stream editor for better user experience
+___
+**1.4**
+
+Changed
 - Moved stream language selection to stream editor
+
+Improved
+- Stream editor for better user experience
 - Stream editor is now fully functional
 
-1.0.3
-- Updated Visuals
-- Implemented version display
-- Implemented stream language
-- Improved Performance
+___
+**1.3**
+
+Added
+- Version display
+- Stream Language
 - Types can be now choosen on new series
-- Fixed Tooltips
-- Fixed streams for movies
-- Removed unused upload interval from options
 
-1.0.2
-- Project rename
-- Implemented new type (Anime)
-- Implemented reorder for streams
-- Fixed json errors
-- Fixed airing series
+Improved
+- Visuals
+- Performance
 
-1.0.1
-- Implemented user fetch for stream sites
-- Implemented stream templates
-- Implemented rightclick add for stream templates
-- Implemented new option to add/edit/delete stream templates
-- Implemented more validations
-- Implemented watchserieslt mapping
-- Implemented force reload
-- Implemented Tooltips
-- Improved stream checker
-- Improved progress handling
-- Improved editing of Series
-- Improved performance of the stream checker
-- Updated User Interaction
-- Fixed Stream generation
+Fixed
+- Tooltips
+- Streams for Movies
+- Unused Upload interval from options
 
-1.0.0
+___
+**1.2**
+
+Added
+- New type (Anime)
+- Reorder for streams
+
+Fixed
+- JSON errors
+- Airing status
+
+___
+**1.1**
+
+Added
+- User fetch for stream sites
+- Stream Templates
+- Rightclick add for stream templates
+- New option to add/edit/delete stream templates
+- More validations
+- Watchserieslt mapping
+- Force reload
+- Tooltips
+- Stream Checker
+- Progress handling
+
+Improved 
+- Editing of Series
+- Performance of the stream checker
+- User Interaction
+- Stream generation
+
+___
+**1.0**
 - Initial release
