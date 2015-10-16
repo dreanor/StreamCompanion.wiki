@@ -24,6 +24,7 @@ Removed
 
 ___
 **1.5**
+
 Added
 - Status bar
 - Help menu
