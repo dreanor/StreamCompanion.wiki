@@ -1,3 +1,17 @@
+**1.8 - QOL Features**
+
+Added
+* History Tab
+* Statistic Tab
+* Option in the right click menu to Reload all Streams in the current View
+
+Changed
+* Redesign of the entire Design
+
+Fixed
+* Updated "gogoanime" domain to the new .io one
+
+___
 **1.7 - Migration to Open Source**
 
 Added
