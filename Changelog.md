@@ -1,3 +1,20 @@
+**1.9.0 - Feeling the subtle UX changes**
+
+Bug Fixes
+* #45 - Statistics tab has weird transparent scrollbar
+* #44 - History not sorted by last modified descending
+* #41 - Last Modified sorting is wrong
+
+New
+* Introduced Live Charts for a more pleasant view of statistics
+* Smoother User Experience
+
+Enhancements
+* #46 - Redesign of the Splash screen
+* #42 - Removed unused 3rd party libraries
+* The application will no longer start as TopMost
+
+___
 **1.8 - QOL Features**
 
 Added
